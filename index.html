@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="Container">
+        <h1>To-do List</h1>
+        <div class="input-section">
+            <div class="search">
+                <label for="search">Search</label>
+                <input type="text" name="search" placeholder="Search" id="search" required>
+            </div>
+            <div class="flex">
+            <label for="activity">Activity :</label>
+            <input type="text" id="act" name="activity" placeholder="example(meeting)" required>
+            <label for="priority">Importance :</label>
+            <select name="priority" id="priority">
+                <option value="High">High</option>
+                <option value="Mid">Medium</option>
+                <option value="Low">Low</option>
+            </select>
+            <button onclick="display()">Add</button>
+            </div>
+        </div>
+        <div class="show" id="show">
+            <h2>List</h2>
+            <ul id="myList">
+            <li class="checked"></li>
+            </ul>
+            
+        </div>
+        
+    </div>
+  <script src="script2.js"></script>  
+</body>
+</html>
